@@ -1,0 +1,11 @@
+The Unreal Engine name, NVIDIA, the NVIDIA logo, DGX and GB10 are trademarks and/or
+registered trademarks of NVIDIA Corporation in the United States and other countries.
+Intel and Qwen are trademarks of their respective owners. "Unsloth" and other community
+names belong to their respective owners. This repository documents an independent
+deployment and is not affiliated with or endorsed by any of them.
+
+DeepSeek-V4.1-Flash-1214 is distributed by DeepSeek under its own model license; the
+EXL3 quantization referenced here is published by Mia's AI Lab (MIT, per its model card)
+and includes accuracy disclosures relative to the DeepSeek source weights.
+
+(c) 2026 Tom Sarihan, Desnet AI LLC

@@ -1,0 +1,77 @@
+{
+ "schema": 1,
+ "label": "stream2",
+ "model": "DeepSeek-V4.1-Flash-1214",
+ "url": "http://127.0.0.1:8888",
+ "salt": "e2405df5",
+ "seed": 1234,
+ "thinking": false,
+ "started": "2026-12-22T23:03:58-0800",
+ "host": "dgx-spark-1",
+ "python": "3.12.3",
+ "argv": [
+  "--suite",
+  "multi",
+  "--streams",
+  "2",
+  "--reps",
+  "2",
+  "--out",
+  "/data/logs-dsv41/bench-multi2.json",
+  "--label",
+  "stream2"
+ ],
+ "snapshots": {},
+ "runs": [
+  {
+   "suite": "multi",
+   "streams": 2,
+   "rep": 0,
+   "errors": [],
+   "per_stream_decode_tok_s": [
+    41.98475062887257,
+    41.75486473065435
+   ],
+   "ttft_s": [
+    0.4557791669940343,
+    0.4563138200028334
+   ],
+   "completion_tokens": 512,
+   "window_s": 6.10737839799549,
+   "aggregate_tok_s": 83.50555127997109,
+   "mean_stream_decode_tok_s": 41.869807679763454,
+   "draft": {
+    "drafted": 386,
+    "accepted": 231
+   }
+  },
+  {
+   "suite": "multi",
+   "streams": 2,
+   "rep": 1,
+   "errors": [],
+   "per_stream_decode_tok_s": [
+    43.15018948597587,
+    41.871773262842055
+   ],
+   "ttft_s": [
+    0.43135773300309666,
+    0.4319424190034624
+   ],
+   "completion_tokens": 512,
+   "window_s": 6.090358600995387,
+   "aggregate_tok_s": 83.73891151773023,
+   "mean_stream_decode_tok_s": 42.51098137440896,
+   "draft": {
+    "drafted": 405,
+    "accepted": 237
+   }
+  }
+ ],
+ "summary": {
+  "multi.2.aggregate_tok_s": 83.62223139885066,
+  "multi.2.per_stream_tok_s": 42.19039452708621,
+  "errors": 0
+ },
+ "finished": "2026-12-22T23:04:11-0800"
+}

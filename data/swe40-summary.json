@@ -1,0 +1,21 @@
+{
+  "suite": "SWE-bench Pro (enterprise-40 slice)",
+  "model": "openai/DeepSeek-V4.1-Flash-1214 (TensorFold dsv41-cuda, TP=2 over 2x DGX Spark)",
+  "endpoint": "http://192.168.8.10:8888/v1",
+  "agent": "mini-swe-agent (mini-extra swebench), workers=4, batch=10, swebtrfs image store",
+  "score": {"passed": 37, "total": 40, "percent": 92.5},
+  "exit_statuses": {"Submitted": 40},
+  "empty_patches": 0,
+  "failures": [
+    "instance_flipt-io__flipt-a42d38a1bb1df267c53d9d4a706cf34825ae3da9",
+    "instance_flipt-io__flipt-56a620b8fc9ef7a0819b47709aa541cdfdbba00b",
+    "instance_flipt-io__flipt-0fd09def402258834b9d6c0eaa6d3b4ab93b4446"
+  ],
+  "wall_time": "~2h50m end-to-end for 40 instances (4 batches of 10, images pulled/pruned per batch)",
+  "baselines_same_suite": {
+    "Qwen3.8-Flash-Next-FP8 (4x DGX Spark TP=4)": "36/40 = 90.0%",
+    "GLM-5.3-Flash (z.ai cloud sampling)": "36/40 = 90.0%",
+    "Qwen3.8-27B-fast2 (RTX 5090)": "30/40 = 75.0%"
+  },
+  "date": "2026-12-22"
+}
